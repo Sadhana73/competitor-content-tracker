@@ -1,5 +1,22 @@
 [
 {
+"url": "https://thehustle.co/news/can-a-voice-assistant-close-agtechs-adoption-gap",
+"title": "Can a voice assistant close agtech's adoption gap?",
+"company": "The Hustle",
+"published": "2026-12-05",
+"dateMissing": false,
+"category": "AI in sales",
+"confidence": "Low",
+"setBy": "Rules",
+"meta": "Old MacDonald had AI... and it might change the industry.",
+"firstParagraph": "",
+"pageType": "Blog",
+"ctas": [],
+"collected": "2026-12-06",
+"viaNews": false,
+"enriched": true
+},
+{
 "url": "https://monday.com/blog/ai-agents/ai-workspace-value",
 "title": "AI workspace value: How to measure and grow ROI",
 "company": "monday.com",
