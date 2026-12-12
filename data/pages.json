@@ -1,5 +1,39 @@
 [
 {
+"url": "https://www.salesforce.com/blog/missionforce-foundry",
+"title": "Introducing Missionforce Foundry – The Sovereign AI Stack that secures your mission",
+"company": "Salesforce",
+"published": "2026-12-12",
+"dateMissing": false,
+"category": "AI in sales",
+"confidence": "Low",
+"setBy": "Rules",
+"meta": "Build and deploy sovereign AI inside your boundary with Missionforce Foundry, turning mission data into controlled action at scale.",
+"firstParagraph": "",
+"pageType": "Blog",
+"ctas": [],
+"collected": "2026-12-12",
+"viaNews": false,
+"enriched": true
+},
+{
+"url": "https://thehustle.co/news/how-one-students-parody-of-a-trendy-sweatshirt-went-viral",
+"title": "How one student’s parody of a trendy sweatshirt went viral",
+"company": "The Hustle",
+"published": "2026-12-12",
+"dateMissing": false,
+"category": "Other",
+"confidence": "Low",
+"setBy": "Rules",
+"meta": "The must-have sweatshirt changes monthly and, sometimes, its logo remains a mystery.",
+"firstParagraph": "",
+"pageType": "Blog",
+"ctas": [],
+"collected": "2026-12-12",
+"viaNews": false,
+"enriched": true
+},
+{
 "url": "https://www.zoho.com/crm/resources/usecases/structuring-deal-life-cycle-quoting-process-using-automation.html",
 "title": "Manufacturing Deal and Quote Management with Zoho CRM",
 "company": "Zoho CRM",
@@ -778,6 +812,23 @@
 "source": "sitemap"
 },
 {
+"url": "https://www.salesforce.com/blog/with-campaign-agent-its-not-too-late-to-reach-holiday-shoppers",
+"title": "With Campaign Agent, it’s not too late to reach holiday shoppers",
+"company": "Salesforce",
+"published": "2026-12-11",
+"dateMissing": false,
+"category": "AI in sales",
+"confidence": "Low",
+"setBy": "Rules",
+"meta": "It's not too late to reach holiday shoppers. Tell Campaign Agent your goal, and build a campaign while shoppers are still shopping.",
+"firstParagraph": "It's not too late to reach holiday shoppers. Tell Campaign Agent your goal, and build a campaign while shoppers are still shopping.",
+"pageType": "Blog",
+"ctas": [],
+"collected": "2026-12-12",
+"viaNews": false,
+"enriched": true
+},
+{
 "url": "https://www.salesforce.com/blog/small-business/how-to-start-an-agency",
 "title": "How to Start an Agency",
 "company": "Salesforce",
@@ -915,6 +966,25 @@
 "Webinar / event"
 ],
 "collected": "2026-12-11",
+"viaNews": false,
+"enriched": true
+},
+{
+"url": "https://blog.hubspot.com/sales/quote-to-cash-cpq-guide",
+"title": "What is quote-to-cash, and how does CPQ work?",
+"company": "HubSpot",
+"published": "2026-12-11",
+"dateMissing": false,
+"category": "Pipeline and deals",
+"confidence": "Low",
+"setBy": "Rules",
+"meta": "What is quote-to-cash? Learn how CPQ configures products, applies pricing, and creates accurate quotes — plus when advanced CPQ is worth it.",
+"firstParagraph": "Many deals slow down after the buyer has already said yes. In HubSpot’s State of B2B Revenue Report , a third of teams take a full business day to deliver a finalized quote after a verbal agreement. The same report found it can take up to two more days to get it signed. The same research found that three in four teams say deals stall or go cold sometimes or very often because the process simply cannot keep up.",
+"pageType": "Blog",
+"ctas": [
+"Template / download"
+],
+"collected": "2026-12-12",
 "viaNews": false,
 "enriched": true
 },
