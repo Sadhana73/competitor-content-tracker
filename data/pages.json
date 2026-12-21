@@ -1,5 +1,22 @@
 [
 {
+"url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAwRUdJYUUwdlN1TGd5dUlGX3F4Vmd0d0FSOUt2WkJYbDZkdW1FMnlWWE1CcVZBSWxFX1VYRTJZWEZrOHBqdE1xbDhiY2R5ODNpZE5iQ1FRREFueFNBaWNXc05LMTB4UnJUQXlENXdyZVNiTENRS2lrUF9WNGVYdw",
+"title": "B2B Marketing Automation",
+"company": "Salesforce",
+"published": "2026-12-20",
+"dateMissing": false,
+"category": "Marketing and email",
+"confidence": "Low",
+"setBy": "Rules",
+"meta": "B2B Marketing Automation Salesforce",
+"firstParagraph": "",
+"pageType": "Blog",
+"ctas": null,
+"collected": "2026-12-21",
+"viaNews": true,
+"enriched": false
+},
+{
 "url": "https://monday.com/blog/project-management/blog-project-management-monday-vs-planview",
 "title": "monday.com vs. Planview: Enterprise comparison [2027]",
 "company": "monday.com",
@@ -35,6 +52,26 @@
 "pageType": "Blog",
 "ctas": [],
 "collected": "2026-12-20",
+"viaNews": false,
+"enriched": true,
+"source": "sitemap"
+},
+{
+"url": "https://monday.com/blog/ai-agents/monday-vs-relevance-ai",
+"title": "monday.com vs. Relevance AI: AI agent comparison [2027]",
+"company": "monday.com",
+"published": "2026-12-20",
+"dateMissing": false,
+"needsDate": false,
+"newInSitemap": true,
+"category": "AI in sales",
+"confidence": "Low",
+"setBy": "Rules",
+"meta": "Compare monday.com and Relevance AI across agent building, automation, integrations, governance, pricing, and AI-powered work execution.",
+"firstParagraph": "--> Your team needs AI agents that can take action, access the right information, and fit the way you already work. Choosing a platform means deciding how you want those agents to connect with your projects, processes, and people.",
+"pageType": "Blog",
+"ctas": [],
+"collected": "2026-12-21",
 "viaNews": false,
 "enriched": true,
 "source": "sitemap"
@@ -398,6 +435,23 @@
 "collected": "2026-12-17",
 "viaNews": false,
 "enriched": true
+},
+{
+"url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE40eGNJUnJmLXRHYmhMTmtGakF3T0E4c0VzdnJFZDl3N3JBVEVWU3NXUlJZX1NjRzVIOWx0UUxNdTltNW9CeW12UEo5T0c3eS1QNWhnRHhxNEM4TGZhbk1OTmY2Wm55WExqQnlqbU1iekxkNlVMc0txekphZkVfQQ",
+"title": "Corporate Social Responsibility",
+"company": "Salesforce",
+"published": "2026-12-17",
+"dateMissing": false,
+"category": "Sales process and productivity",
+"confidence": "Low",
+"setBy": "Rules",
+"meta": "Corporate Social Responsibility Salesforce",
+"firstParagraph": "",
+"pageType": "Blog",
+"ctas": null,
+"collected": "2026-12-21",
+"viaNews": true,
+"enriched": false
 },
 {
 "url": "https://monday.com/blog/updates/monday-claude-integration",
